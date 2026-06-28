@@ -1,0 +1,382 @@
+{
+  "id": "sun-pee-zombie",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@pee_zombie Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_fd54881b1227",
+    "display_name": "pee_zombie",
+    "user_id": "@pee_zombie",
+    "description": "Community Archive-derived proof-of-search sun for @pee_zombie.",
+    "document_count": 22553,
+    "word_count": 525397,
+    "active_days": 1042,
+    "emissions": [
+      "Which",
+      "Don",
+      "Many",
+      "Yeah",
+      "Think",
+      "Good"
+    ],
+    "generated_at": "2026-06-28T22:09:12.089692+00:00",
+    "color": "#f59e0b",
+    "mass": 13.172
+  },
+  "planets": [
+    {
+      "id": "planet_13aa61c795f3",
+      "name": "Which",
+      "summary": "Archive cluster around which: 18261 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "which",
+        "way",
+        "here",
+        "any",
+        "really"
+      ],
+      "artifacts": [
+        {
+          "id": "art_9929b2687f6b",
+          "title": "Which receipt from 2022-08-01",
+          "excerpt": "the two halves of ingroup https://t.co/2q7Wbg4qmL",
+          "source_document_id": "1554194861854756865",
+          "timestamp": "2022-08-01T19:58:25+00:00",
+          "url": "https://x.com/pee_zombie/status/1554194861854756865",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: which, way, here, any."
+        },
+        {
+          "id": "art_1ba580717ba4",
+          "title": "Which receipt from 2024-11-29",
+          "excerpt": "I'll just say that as a confused young autist around 15-20 yrs ago I read a lot of PUA stuff less so as a way to trick women into sleeping w me and more bc they seemed to be the only ones saying anything at seemed at all reasonable about intersexual dynamics https://t.co/WyCbmEbLVA",
+          "source_document_id": "1862625458333884453",
+          "timestamp": "2024-11-29T22:31:29+00:00",
+          "url": "https://x.com/pee_zombie/status/1862625458333884453",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: which, way, here, any."
+        },
+        {
+          "id": "art_56dd08e6f416",
+          "title": "Which receipt from 2024-10-03",
+          "excerpt": "the one thing that truly helped me fix my self-talk was asking if I'd speak to a friend that way\n\nit's sort of a trap bc then you tell urself \"ofc not but it's different\" and then u ask \"why is it different\" and then u say \"well bc I have higher standards for myself\" and https://t.co/qa0RBNQAWk",
+          "source_document_id": "1841759558764789763",
+          "timestamp": "2024-10-03T08:37:51+00:00",
+          "url": "https://x.com/pee_zombie/status/1841759558764789763",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: which, way, here, any."
+        },
+        {
+          "id": "art_cd2742f9655b",
+          "title": "Which receipt from 2023-05-08",
+          "excerpt": "took me years to accept the simple truth the endless incidence of such events forces me to admit, namely that if a semantic system is used consistently and reliably demonstrates predictive power, that in of itself is evidence for it possessing some amount of Truth https://t.co/2AtFIl024q",
+          "source_document_id": "1655635462646648835",
+          "timestamp": "2023-05-08T18:07:09+00:00",
+          "url": "https://x.com/pee_zombie/status/1655635462646648835",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: which, way, here, any."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_0404a3f8df72",
+      "proof_score": 1,
+      "mass": 38.671,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_8413eda2da20",
+      "name": "Don",
+      "summary": "Archive cluster around don: 1147 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "think",
+        "know",
+        "want",
+        "really"
+      ],
+      "artifacts": [
+        {
+          "id": "art_fe96c5ad3a1d",
+          "title": "Don receipt from 2024-11-29",
+          "excerpt": "the default advice seemed geared at people v much unlike me and no one whole acknowledge the actual shape of what was going on \n\nno one but the PUAs\n\nnow if you're relatively Normal and well adjusted you kind if just Get It and don't a need to seek out anything else \n\nbut I didnt",
+          "source_document_id": "1862625461848727976",
+          "timestamp": "2024-11-29T22:31:30+00:00",
+          "url": "https://x.com/pee_zombie/status/1862625461848727976",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, think, know, want."
+        },
+        {
+          "id": "art_3863d91b5800",
+          "title": "Don receipt from 2021-05-06",
+          "excerpt": "the biggest privilege we don't talk about is sleep privilege\n\nsometimes I realize that so many people just... don't properly get a good night's sleep regularly and there fucking tragic\n\nyall really out here trying to build a house on a shaky foundation\n\nmany such cases",
+          "source_document_id": "1390347854401753090",
+          "timestamp": "2021-05-06T16:48:54+00:00",
+          "url": "https://x.com/pee_zombie/status/1390347854401753090",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, think, know, want."
+        },
+        {
+          "id": "art_1aa0c1ff4ac2",
+          "title": "Don receipt from 2021-10-28",
+          "excerpt": "the problem with sharp minds is that they tend to get stuck where blunter ones don't",
+          "source_document_id": "1453784481391808513",
+          "timestamp": "2021-10-28T18:03:25+00:00",
+          "url": "https://x.com/pee_zombie/status/1453784481391808513",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, think, know, want."
+        },
+        {
+          "id": "art_dca5e3ae8fbf",
+          "title": "Don receipt from 2022-03-02",
+          "excerpt": "people don't believe me but I've personally seen this multiple times both in coworkers &amp; candidates\n\npeople really be out there straight up not able to code\n\nthey can be v skilled at high level architecture, office politics, deflection/obfuscation, copy/paste\n\nbut they can't code https://t.co/EYDgJdk7jO",
+          "source_document_id": "1498811472939474946",
+          "timestamp": "2022-03-02T00:04:36+00:00",
+          "url": "https://x.com/pee_zombie/status/1498811472939474946",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, think, know, want."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_6d909a598bff",
+      "proof_score": 1,
+      "mass": 31.611,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_76dd52f3e96f",
+      "name": "Many",
+      "summary": "Archive cluster around many: 871 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "many",
+        "such",
+        "way",
+        "these",
+        "think"
+      ],
+      "artifacts": [
+        {
+          "id": "art_45bf6ac5e49c",
+          "title": "Many receipt from 2024-07-22",
+          "excerpt": "this is v real &amp; yet it saddens me how little empathy many have for this, ironically\n\nlike yeah many of us undersocialized men take embarrassingly long to develop a robust theory of mind due to the lack of opportunity for deep connection &amp; intimacy we're always discussing on here https://t.co/TJmORxa4eA",
+          "source_document_id": "1815448777026609248",
+          "timestamp": "2024-07-22T18:08:12+00:00",
+          "url": "https://x.com/pee_zombie/status/1815448777026609248",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: many, such, way, these."
+        },
+        {
+          "id": "art_2d13e7993e54",
+          "title": "Many receipt from 2022-01-25",
+          "excerpt": "the bay area rationalist community has had many positive externalities, but one of the unfortunate consequences of its memeplex is that some people feel like it's normal and fine to post highly embarrassing personal anecdotes publicly online, and not just fine but actively good",
+          "source_document_id": "1485991044797902853",
+          "timestamp": "2022-01-25T15:00:48+00:00",
+          "url": "https://x.com/pee_zombie/status/1485991044797902853",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: many, such, way, these."
+        },
+        {
+          "id": "art_7ed7e1311226",
+          "title": "Many receipt from 2023-05-08",
+          "excerpt": "a blasphemous idea to many, and yet this one relaxation enabled precisely the requisite refactor\n\ntreating qi, the metaphysical substance underpinning the systems logic, as a virtual substance instead of physical, salvages it from the strict deterministic materialist's trash heap",
+          "source_document_id": "1655636688670973960",
+          "timestamp": "2023-05-08T18:12:01+00:00",
+          "url": "https://x.com/pee_zombie/status/1655636688670973960",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: many, such, way, these."
+        },
+        {
+          "id": "art_2aedfe28bb9d",
+          "title": "Many receipt from 2021-12-18",
+          "excerpt": "starting yoga made my life much worse in several ways, as I was now headed away from local minima towards global, and much more aware of the valleys along the way; it only paid off after many months of misery\n\nmuch of life follows this same pattern https://t.co/TwALYh1XBE",
+          "source_document_id": "1472315784038920196",
+          "timestamp": "2021-12-18T21:20:11+00:00",
+          "url": "https://x.com/pee_zombie/status/1472315784038920196",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: many, such, way, these."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_bc1e8fdaf770",
+      "proof_score": 1,
+      "mass": 31.144,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_b3fa6df1a5c9",
+      "name": "Yeah",
+      "summary": "Archive cluster around yeah: 1017 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "yeah",
+        "hell",
+        "good",
+        "tbh",
+        "think"
+      ],
+      "artifacts": [
+        {
+          "id": "art_9273c8f0f905",
+          "title": "Yeah receipt from 2024-07-11",
+          "excerpt": "how to go about not resenting one who has deprived you of a load-bearing delusion?\n\nlike, yeah, its ultimately in my favor to confront reality and learn to deal\n\nbut, hey, I was using that cope. give it back :(",
+          "source_document_id": "1811254193841180699",
+          "timestamp": "2024-07-11T04:20:25+00:00",
+          "url": "https://x.com/pee_zombie/status/1811254193841180699",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yeah, hell, good, tbh."
+        },
+        {
+          "id": "art_1d2bd7becb4e",
+          "title": "Yeah receipt from 2022-04-09",
+          "excerpt": "@cauchyfriend @peachblvd yeah this is it. back when I dressed tech it was bc I put 0 effort or thought into clothing, didn't recognize it as an optimization domain. ur theory is nice grace but it's overcomplicating this simple question",
+          "source_document_id": "1512637564699688960",
+          "timestamp": "2022-04-09T03:44:33+00:00",
+          "url": "https://x.com/pee_zombie/status/1512637564699688960",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yeah, hell, good, tbh."
+        },
+        {
+          "id": "art_cdd84eff6044",
+          "title": "Yeah receipt from 2021-10-12",
+          "excerpt": "@leaacta programming is really fun if you enjoy suffering so yeah",
+          "source_document_id": "1448036236074094596",
+          "timestamp": "2021-10-12T21:21:56+00:00",
+          "url": "https://x.com/pee_zombie/status/1448036236074094596",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yeah, hell, good, tbh."
+        },
+        {
+          "id": "art_3b64573b1b6c",
+          "title": "Yeah receipt from 2022-03-02",
+          "excerpt": "@ivashko yeah that's certainly a choice one can make\n\ncurrently fighting very hard to not let my org make this choice\n\nensuring architects are capable of implementing their designs (and implicitly threatening that they may be assigned to implement them) does a lot to align incentives",
+          "source_document_id": "1498813477120524290",
+          "timestamp": "2022-03-02T00:12:34+00:00",
+          "url": "https://x.com/pee_zombie/status/1498813477120524290",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yeah, hell, good, tbh."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_8784cca01e11",
+      "proof_score": 1,
+      "mass": 30.065,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_4fdb30a5d994",
+      "name": "Think",
+      "summary": "Archive cluster around think: 589 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "way",
+        "really",
+        "here",
+        "good"
+      ],
+      "artifacts": [
+        {
+          "id": "art_e9439163ce1e",
+          "title": "Think receipt from 2022-01-25",
+          "excerpt": "I think the day I truly grew up was when I realized that most of my school bullies were just cringing at how badly I was embarrassing &amp; were trying to help me stop that thru public shaming\n\nI deeply resented their behavior at the time bc I didn't understand why they were doing it",
+          "source_document_id": "1485991032974200836",
+          "timestamp": "2022-01-25T15:00:45+00:00",
+          "url": "https://x.com/pee_zombie/status/1485991032974200836",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, way, really, here."
+        },
+        {
+          "id": "art_e30317849421",
+          "title": "Think receipt from 2024-11-29",
+          "excerpt": "the PUAs get a bad rap for what are admittedly p good reasons \n\nbut I think it's important to acknowledge the good there was in the strictly analytic aspects of that movement \n\nI still think about those ideas often, if only to understand the failings of the remaining adherents",
+          "source_document_id": "1862625482556006670",
+          "timestamp": "2024-11-29T22:31:35+00:00",
+          "url": "https://x.com/pee_zombie/status/1862625482556006670",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, way, really, here."
+        },
+        {
+          "id": "art_64f870cce5ea",
+          "title": "Think receipt from 2022-05-20",
+          "excerpt": "@ilex_ulmus I used to think this way but eventually decided that all of this is just abstract nonsense &amp; none of that matters in the face of the reality that ur ignoring a real person asking u for help it costs u nothing to provide\n\nu can't utilitarian account ur way into being a good person",
+          "source_document_id": "1527468879181643797",
+          "timestamp": "2022-05-20T01:58:54+00:00",
+          "url": "https://x.com/pee_zombie/status/1527468879181643797",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, way, really, here."
+        },
+        {
+          "id": "art_4d0f42a0b1fd",
+          "title": "Think receipt from 2022-03-01",
+          "excerpt": "@nosilverv yes, you would be crazy to think that",
+          "source_document_id": "1498795771486953472",
+          "timestamp": "2022-03-01T23:02:12+00:00",
+          "url": "https://x.com/pee_zombie/status/1498795771486953472",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, way, really, here."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_890ec21de67a",
+      "proof_score": 0.988,
+      "mass": 29.385,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_cc4be2edbb95",
+      "name": "Good",
+      "summary": "Archive cluster around good: 668 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "way",
+        "thing",
+        "too",
+        "really"
+      ],
+      "artifacts": [
+        {
+          "id": "art_6a06a19c7062",
+          "title": "Good receipt from 2023-09-08",
+          "excerpt": "hey early 20s men of tpot protip listen up: invest a few hours into learning about scents. if you smell good women will approach you literally all the time everywhere randomly to ask what you're wearing. sounds fake I know but it's true. truly disproportionate ROI here",
+          "source_document_id": "1700166245713125474",
+          "timestamp": "2023-09-08T15:16:35+00:00",
+          "url": "https://x.com/pee_zombie/status/1700166245713125474",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, way, thing, too."
+        },
+        {
+          "id": "art_3b44e8d91e5f",
+          "title": "Good receipt from 2022-05-13",
+          "excerpt": "going to experiment with reclaiming the r word irl\n\nit's just so good and powerful and I've resented being pressured against using it for years tbh",
+          "source_document_id": "1525255719909564417",
+          "timestamp": "2022-05-13T23:24:36+00:00",
+          "url": "https://x.com/pee_zombie/status/1525255719909564417",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, way, thing, too."
+        },
+        {
+          "id": "art_3dd27f75fc61",
+          "title": "Good receipt from 2021-07-25",
+          "excerpt": "the problem with smart distractible people is that they're very good at trying every possible solution besides trying harder to focus",
+          "source_document_id": "1419368144574025731",
+          "timestamp": "2021-07-25T18:45:10+00:00",
+          "url": "https://x.com/pee_zombie/status/1419368144574025731",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, way, thing, too."
+        },
+        {
+          "id": "art_220933433dd6",
+          "title": "Good receipt from 2023-01-05",
+          "excerpt": "@kitten_beloved I feel you but tbh this thought process in the video is Good. she's slowly working her way thru untangling the tension btwn her socially inherited opinions and her individual experience, seems like she'll get there eventually",
+          "source_document_id": "1610794871169712135",
+          "timestamp": "2023-01-05T00:26:39+00:00",
+          "url": "https://x.com/pee_zombie/status/1610794871169712135",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, way, thing, too."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_c84683297ca5",
+      "proof_score": 1,
+      "mass": 29.492,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
